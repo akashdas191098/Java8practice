@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ConvertListToMap/ConvertListToMap.iml" filepath="$PROJECT_DIR$/ConvertListToMap/ConvertListToMap.iml" />
+      <module fileurl="file://$PROJECT_DIR$/EvenOdd/EvenOdd.iml" filepath="$PROJECT_DIR$/EvenOdd/EvenOdd.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FindDuplicate/FindDuplicate.iml" filepath="$PROJECT_DIR$/FindDuplicate/FindDuplicate.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FindLongestString/FindLongestString.iml" filepath="$PROJECT_DIR$/FindLongestString/FindLongestString.iml" />
+      <module fileurl="file://$PROJECT_DIR$/FindNonRepeating/FindNonRepeating.iml" filepath="$PROJECT_DIR$/FindNonRepeating/FindNonRepeating.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Java8practice.iml" filepath="$PROJECT_DIR$/.idea/Java8practice.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JoinListOfString/JoinListOfString.iml" filepath="$PROJECT_DIR$/JoinListOfString/JoinListOfString.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LengthGreaterThanFive/LengthGreaterThanFive.iml" filepath="$PROJECT_DIR$/LengthGreaterThanFive/LengthGreaterThanFive.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MaxMin/MaxMin.iml" filepath="$PROJECT_DIR$/MaxMin/MaxMin.iml" />
+      <module fileurl="file://$PROJECT_DIR$/NumbersThatStartWithDigitOne/NumbersThatStartWithDigitOne.iml" filepath="$PROJECT_DIR$/NumbersThatStartWithDigitOne/NumbersThatStartWithDigitOne.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Occurence/Occurence.iml" filepath="$PROJECT_DIR$/Occurence/Occurence.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PartitionNumberEvenOdd/PartitionNumberEvenOdd.iml" filepath="$PROJECT_DIR$/PartitionNumberEvenOdd/PartitionNumberEvenOdd.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RemoveDuplicates/RemoveDuplicates.iml" filepath="$PROJECT_DIR$/RemoveDuplicates/RemoveDuplicates.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SecondHeights/SecondHeights.iml" filepath="$PROJECT_DIR$/SecondHeights/SecondHeights.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SortEmployee/SortEmployee.iml" filepath="$PROJECT_DIR$/SortEmployee/SortEmployee.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SumOfAll/SumOfAll.iml" filepath="$PROJECT_DIR$/SumOfAll/SumOfAll.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Top3HighestNumbers/Top3HighestNumbers.iml" filepath="$PROJECT_DIR$/Top3HighestNumbers/Top3HighestNumbers.iml" />
+      <module fileurl="file://$PROJECT_DIR$/UpperCase/UpperCase.iml" filepath="$PROJECT_DIR$/UpperCase/UpperCase.iml" />
+      <module fileurl="file://$PROJECT_DIR$/WorkWithEmployee/WorkWithEmployee.iml" filepath="$PROJECT_DIR$/WorkWithEmployee/WorkWithEmployee.iml" />
+    </modules>
+  </component>
+</project>
