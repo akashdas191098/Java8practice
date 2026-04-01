@@ -10,6 +10,7 @@
       <module fileurl="file://$PROJECT_DIR$/.idea/Java8practice.iml" filepath="$PROJECT_DIR$/.idea/Java8practice.iml" />
       <module fileurl="file://$PROJECT_DIR$/JoinListOfString/JoinListOfString.iml" filepath="$PROJECT_DIR$/JoinListOfString/JoinListOfString.iml" />
       <module fileurl="file://$PROJECT_DIR$/LengthGreaterThanFive/LengthGreaterThanFive.iml" filepath="$PROJECT_DIR$/LengthGreaterThanFive/LengthGreaterThanFive.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LongestString/LongestString.iml" filepath="$PROJECT_DIR$/LongestString/LongestString.iml" />
       <module fileurl="file://$PROJECT_DIR$/MaxMin/MaxMin.iml" filepath="$PROJECT_DIR$/MaxMin/MaxMin.iml" />
       <module fileurl="file://$PROJECT_DIR$/NumbersThatStartWithDigitOne/NumbersThatStartWithDigitOne.iml" filepath="$PROJECT_DIR$/NumbersThatStartWithDigitOne/NumbersThatStartWithDigitOne.iml" />
       <module fileurl="file://$PROJECT_DIR$/Occurence/Occurence.iml" filepath="$PROJECT_DIR$/Occurence/Occurence.iml" />

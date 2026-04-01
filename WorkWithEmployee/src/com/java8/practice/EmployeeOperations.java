@@ -75,5 +75,7 @@ public class EmployeeOperations {
 //        List<Employee> salaryGreaterByavg = employeeMethods.salaryGreaterByAvg(employees);
 //
 //        System.out.println("salarg greater by dept avg : "+salaryGreaterByavg);
+
+        System.out.println("\n2nd Longest name : "+employeeMethods.LongestName(employees));
     }
 }

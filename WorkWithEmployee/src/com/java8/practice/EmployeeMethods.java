@@ -92,4 +92,10 @@ public class EmployeeMethods {
 //                .filter(e->e.getSalary()> avgSalary.get(e))
 //                .collect(Collectors.toList());
 //    }
+
+    public Integer LongestName(List<Employee> employees){
+        return employees
+                .stream().map(Employee::getName).sorted(Comparator.comparingInt(String::length).reversed())
+                .skip(1).findFirst().get().length();
+    }
 }
