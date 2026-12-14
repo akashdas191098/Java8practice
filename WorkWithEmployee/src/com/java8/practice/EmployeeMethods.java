@@ -1,9 +1,6 @@
 package com.java8.practice;
 
-import java.util.Comparator;
-import java.util.List;
-import java.util.Map;
-import java.util.Optional;
+import java.util.*;
 import java.util.stream.Collectors;
 
 public class EmployeeMethods {
@@ -97,5 +94,15 @@ public class EmployeeMethods {
         return employees
                 .stream().map(Employee::getName).sorted(Comparator.comparingInt(String::length).reversed())
                 .skip(1).findFirst().get().length();
+    }
+
+    public Map<Integer,String> employeeMap(List<Employee> employees){
+        return employees.stream()
+                .collect(Collectors.toMap(Employee::getId,Employee::getName));
+    }
+
+    public Map<Boolean, List<Employee>> partitionBySalary(List<Employee> employees){
+        return employees.stream()
+                .collect(Collectors.partitioningBy(e->e.getSalary()>60000));
     }
 }

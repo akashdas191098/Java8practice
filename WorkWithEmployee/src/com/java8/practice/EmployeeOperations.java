@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.stream.Collectors;
 
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
@@ -77,5 +78,13 @@ public class EmployeeOperations {
 //        System.out.println("salarg greater by dept avg : "+salaryGreaterByavg);
 
         System.out.println("\n2nd Longest name : "+employeeMethods.LongestName(employees));
+
+        System.out.println("\nEmployee Map\n");
+
+        Map<Integer,String> employeeMap = employeeMethods.employeeMap(employees);
+        employeeMap.forEach((id,name)->System.out.println(id+" -> "+name));
+
+        System.out.println("Partition by name\n");
+        employeeMethods.partitionBySalary(employees).forEach((result,employeeData)->System.out.println(result+" -> "+employeeData.stream().map(Employee::getName).collect(Collectors.toList())));
     }
 }
